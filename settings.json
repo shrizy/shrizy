@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-emerald.svg",
+  "backgroundColor": "#0b1220",
+  "foregroundColor": "#f8fafc",
+  "strongColor": "#34d399",
+  "weakColor": "#94a3b8",
+  "radarColor": "#10b981",
+  "growingAnimation": true,
+  "contribColors": [
+    "#162032",
+    "#064e3b",
+    "#047857",
+    "#10b981",
+    "#34d399"
+  ]
+}
