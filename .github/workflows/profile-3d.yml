@@ -14,7 +14,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
           USERNAME: shrizy
-          SETTING_JSON: '{"type":"normal","fileName":"profile-emerald.svg","backgroundColor":"#0b1220","foregroundColor":"#f8fafc","strongColor":"#34d399","weakColor":"#94a3b8","radarColor":"#10b981","growingAnimation":true,"contribColors":["#162032","#064e3b","#047857","#10b981","#34d399"]}'
+          SETTING_JSON: setting.json
       - run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
