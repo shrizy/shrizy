@@ -3,6 +3,7 @@
 # Shrey
 
 Computer Science and Computational Biology at ETH Zurich & UZH
+Founder @ Biochronology. Currently Building Nanoscopy.
 
 </div>
 
