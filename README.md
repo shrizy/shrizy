@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**shrizy/shrizy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Shrey
 
-Here are some ideas to get you started:
+Computer Science and Computational Biology at ETH Zurich & UZH
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### The city I built this year
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-emerald.svg" alt="Emerald 3D Contribution City" width="100%" />
+</div>
+
+### Research & engineering galaxy
+
+<div align="center">
+  <img src="./interests-galaxy.svg" alt="Rotating Research & Tech Galaxy" width="100%" />
+</div>
